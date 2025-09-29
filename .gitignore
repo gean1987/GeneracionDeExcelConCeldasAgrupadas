@@ -1,0 +1,7 @@
+# Archivos de configuración y temporales de Visual Studio
+.vs/
+*.user
+*.suo
+*.vscode/
+bin/
+obj/
